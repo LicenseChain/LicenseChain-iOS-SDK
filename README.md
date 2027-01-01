@@ -36,7 +36,7 @@ Successful **`POST /v1/licenses/verify`** may include **`license_token`**, **`li
 Add to your `Podfile`:
 
 ```ruby
-pod 'LicenseChainiOS', '~> 1.0.3'
+pod 'LicenseChainiOS', '~> 1.0.4'
 ```
 
 Then run:
