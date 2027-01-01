@@ -36,7 +36,7 @@ Successful **`POST /v1/licenses/verify`** may include **`license_token`**, **`li
 Add to your `Podfile`:
 
 ```ruby
-pod 'LicenseChainiOS', '~> 1.0.4'
+pod 'LicenseChainiOS', '~> 1.0.3'
 ```
 
 Then run:
@@ -44,6 +44,8 @@ Then run:
 ```bash
 pod install
 ```
+
+CocoaPods `LicenseChainiOS` is **1.0.3**. The activate and deactivate helpers are in [GitHub v1.0.4](https://github.com/LicenseChain/LicenseChain-iOS-SDK/releases/tag/v1.0.4) until CocoaPods has 1.0.4.
 
 ### Method 2: Swift Package Manager
 
